@@ -14,6 +14,7 @@ int main(int argc, char* argv[]) {
         min_value = temp;
     }
 
+    srand(time(0));
     // Create an array of random integers from min_value to max_value
     std::vector<int> arr(num_values);
     for (int i = 0; i < num_values; i++) {

@@ -3,7 +3,7 @@
 #include <vector>
 #include <climits>
 
-int main(int argc, char* argv[]) {
+int main() {
     std::vector<int> arr;
 
     std::ifstream file("input.txt");
